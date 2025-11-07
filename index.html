@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="survey-container">
+    <h2>Quick Survey</h2>
+    <p id="progress"></p>
+    <div id="questionBox">
+      <p id="questionText"></p>
+      <input type="text" id="answerInput" placeholder="Type your answer...">
+      <button id="nextBtn">Next</button>
+    </div>
+
+    <div id="results" class="hidden">
+      <h3>Your Survey Answers:</h3>
+      <ul id="answersList"></ul>
+      <button onclick="location.reload()">Take Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
